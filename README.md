@@ -1,6 +1,10 @@
-# Blind 75 LeetCode Problems Checklist ✅
+# Blind 75 | Coding Interview Practice
 
-A curated list of the Blind 75 LeetCode problems for coding interviews. Fork this repo and tick off problems as you solve them. Happy coding! 🚀
+A topic-organized study checklist for data structures and algorithms. Checkboxes track practice progress, not independently verified solutions.
+
+## Practice methodology
+
+For each problem, document the approach, time and space complexity, edge cases, and tested solution. Revisit difficult problems periodically.
 
 ---
 
