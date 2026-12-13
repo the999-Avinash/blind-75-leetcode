@@ -2,6 +2,12 @@
 
 A topic-organized study checklist for data structures and algorithms. Checkboxes track practice progress, not independently verified solutions.
 
+## Reference implementations
+
+Five array problems have Python reference implementations in [solutions/arrays.py](solutions/arrays.py), with edge-case tests and complexity notes. These are study references, not evidence of personal LeetCode submissions. The original practice checklist remains unchanged.
+
+Run `python -m unittest discover -s tests -v` from the repository root (Python 3.12). CI runs the same suite on every push and pull request.
+
 ## Practice methodology
 
 For each problem, document the approach, time and space complexity, edge cases, and tested solution. Revisit difficult problems periodically.
